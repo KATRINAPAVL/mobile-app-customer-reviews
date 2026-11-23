@@ -1,8 +1,8 @@
 {
   "app_id": "lv.citadele.mobile",
   "app_name": "Citadele Bank (Android)",
-  "fetched_at_utc": "2026-11-16T14:40:13.598657+00:00",
-  "review_count": 2469,
+  "fetched_at_utc": "2026-11-23T17:17:11.287344+00:00",
+  "review_count": 2471,
   "passes_used": [
     "lv/lv",
     "lv/ru",
@@ -13247,6 +13247,27 @@
       "reply_at_iso": ""
     },
     {
+      "review_id": "fa7736b9-f13f-4c96-b06f-440325603561",
+      "primary_locale": "lv/ru/newest",
+      "fetched_via": [
+        "lv/ru/newest",
+        "lt/ru/newest",
+        "ee/ru/newest",
+        "lv/ru/most_relevant",
+        "lt/ru/most_relevant",
+        "ee/ru/most_relevant"
+      ],
+      "primary_country": "Latvia",
+      "rating": 1,
+      "content": "люди в общем моё мнение: Не идут на встречу к клиентам. На ощущение банк ситадел это ГОСПОДЬ БОГ А Я ОСЁЛ, БОМЖ, В ОБЩЕМ НИЧТОЖЕСТВО. банк берётся и работает лишь с клиентами высшего сорта. БАНК ДЛЯ ИЗБРАННЫХ. Для обычных смертных вроде меня лишь крупицу услуг предоставляют. на получение кредита даже в один цент никаких шансов. и ещё куча недостатков словами не описать.",
+      "author_name": "Manas Abdimalik uulu",
+      "app_version": "46.4",
+      "updated_iso": "2026-11-17T19:41:58",
+      "thumbs_up": 0,
+      "reply_content": "",
+      "reply_at_iso": ""
+    },
+    {
       "review_id": "393c35e9-9347-4cf2-8614-c1c2d74140f6",
       "primary_locale": "lv/ru/newest",
       "fetched_via": [
@@ -13893,7 +13914,7 @@
       "author_name": "per4i4inkaa",
       "app_version": "46.4",
       "updated_iso": "2026-09-18T19:22:47",
-      "thumbs_up": 4,
+      "thumbs_up": 5,
       "reply_content": "",
       "reply_at_iso": ""
     },
@@ -35885,6 +35906,27 @@
       "reply_at_iso": ""
     },
     {
+      "review_id": "bb70265b-5915-4ec5-9023-c9676671d98f",
+      "primary_locale": "lv/en/newest",
+      "fetched_via": [
+        "lv/en/newest",
+        "lt/en/newest",
+        "ee/en/newest",
+        "lv/en/most_relevant",
+        "lt/en/most_relevant",
+        "ee/en/most_relevant"
+      ],
+      "primary_country": "Latvia",
+      "rating": 5,
+      "content": "good",
+      "author_name": "Rangarirai Rushwaya",
+      "app_version": "46.4",
+      "updated_iso": "2026-11-16T19:12:38",
+      "thumbs_up": 0,
+      "reply_content": "",
+      "reply_at_iso": ""
+    },
+    {
       "review_id": "c392b915-b85d-4cce-9396-6eec1bf0518a",
       "primary_locale": "lv/en/newest",
       "fetched_via": [
@@ -39090,7 +39132,7 @@
       "primary_country": "Latvia",
       "rating": 4,
       "content": "Biometry login setting not saved. Next run I need login with PIN. Biometry Login option in settings turns off next time",
-      "author_name": "Il Arn",
+      "author_name": "Il Il",
       "app_version": "16.2",
       "updated_iso": "2024-06-28T07:13:11",
       "thumbs_up": 2,
@@ -44139,7 +44181,7 @@
       "primary_country": "Lithuania",
       "rating": 5,
       "content": "SUPER !",
-      "author_name": "Andrius",
+      "author_name": "Andrius Jurgaitis",
       "app_version": "46.4",
       "updated_iso": "2026-10-22T21:01:39",
       "thumbs_up": 1,
